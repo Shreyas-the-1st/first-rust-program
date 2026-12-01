@@ -4,7 +4,7 @@ fn main() {
 
     let sequence: &str = "ATGATTCCTCATGAAGAGCCTGGATCCCCTACAGAAATCAAATGTGACTTTCCGTTTATCAGACTAAAATCAGAGCCATCCAGACAGTGA";
 
-    let length: f64 = sequence.len();
+    let length: usize = sequence.len();
 
     println!("DNA Sequence: {}", sequence);
     println!("Sequence Length: {} bp", length);
